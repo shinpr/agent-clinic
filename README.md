@@ -11,7 +11,7 @@ Diagnostics for agent-assisted work. Each one is a separate plugin, and you inst
 
 Both report what they found and leave the fixes to you. Neither one edits your code.
 
-Add the marketplace once:
+For Claude Code or Codex, add the marketplace once:
 
 ```text
 /plugin marketplace add shinpr/agent-clinic
@@ -106,6 +106,12 @@ Then install:
 
 ```sh
 codex plugin add outcome-doctor@agent-clinic
+```
+
+In Antigravity CLI, install Outcome Doctor directly from GitHub.
+
+```sh
+agy plugin install https://github.com/shinpr/agent-clinic/tree/main/outcome-doctor
 ```
 
 Start a new session afterwards so the skill is loaded.
